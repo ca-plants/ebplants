@@ -1,5 +1,5 @@
 name,id,obsId,ext,licenseCode,attrName
-Abutilon theophrasti,323183917,185084559,jpg,cc-by-nc,rachelahouser
+Abutilon theophrasti,323183917,185084559,jpg,cc-by-nc,Rachel Houser
 Abutilon theophrasti,225631275,132496652,jpg,cc-by-nc,Andrea Wuenschel
 Abutilon theophrasti,225631294,132496652,jpg,cc-by-nc,Andrea Wuenschel
 Abutilon theophrasti,225631314,132496652,jpg,cc-by-nc,Andrea Wuenschel
@@ -63,7 +63,7 @@ Acer macrophyllum,122128625,74707996,jpg,cc0
 Acer macrophyllum,122128590,74707996,jpg,cc0
 Acer macrophyllum,69445140,43793077,jpg,cc-by-nc,Merrik Bush
 Acer macrophyllum,69445155,43793077,jpg,cc-by-nc,Merrik Bush
-Acer macrophyllum,56014035,35518418,jpg,cc-by-nc,kendalloei
+Acer macrophyllum,56014035,35518418,jpg,cc-by,kendalloei
 Acer negundo,265342693,153616965,jpeg,cc-by-nc,Friends of Five Creeks
 Acer negundo,323078091,185030926,jpg,cc-by-nc,Gretchen Reynolds
 Acer negundo,265343503,153617496,jpeg,cc-by-nc,Friends of Five Creeks
@@ -154,11 +154,11 @@ Agoseris grandiflora var. grandiflora,293531401,169315342,jpg,cc-by-nc,Lisa Pate
 Agoseris grandiflora var. grandiflora,293531424,169315342,jpg,cc-by-nc,Lisa Paterson
 Agoseris grandiflora var. grandiflora,293531449,169315342,jpg,cc-by-nc,Lisa Paterson
 Agoseris grandiflora var. grandiflora,293531592,169315342,jpg,cc-by-nc,Lisa Paterson
-Agoseris heterophylla var. cryptopleura,285749401,165098914,jpeg,cc-by-nc,Jonathon
-Agoseris heterophylla var. cryptopleura,285749534,165098914,jpeg,cc-by-nc,Jonathon
-Agoseris heterophylla var. cryptopleura,285749612,165098914,jpeg,cc-by-nc,Jonathon
-Agoseris heterophylla var. cryptopleura,285749702,165098914,jpeg,cc-by-nc,Jonathon
-Agoseris heterophylla var. cryptopleura,285749674,165098914,jpeg,cc-by-nc,Jonathon
+Agoseris heterophylla var. cryptopleura,285749401,165098914,jpeg,cc-by-nc,Jonathon Schmidt
+Agoseris heterophylla var. cryptopleura,285749534,165098914,jpeg,cc-by-nc,Jonathon Schmidt
+Agoseris heterophylla var. cryptopleura,285749612,165098914,jpeg,cc-by-nc,Jonathon Schmidt
+Agoseris heterophylla var. cryptopleura,285749702,165098914,jpeg,cc-by-nc,Jonathon Schmidt
+Agoseris heterophylla var. cryptopleura,285749674,165098914,jpeg,cc-by-nc,Jonathon Schmidt
 Agoseris heterophylla var. heterophylla,284333042,164349299,jpg,cc-by-nc,Helen Hancock
 Agoseris heterophylla var. heterophylla,284351382,164349299,jpg,cc-by-nc,Helen Hancock
 Agoseris heterophylla var. heterophylla,640491449,351008098,jpg,cc-by-nc,Helen Hancock
@@ -218,11 +218,11 @@ Alisma lanceolatum,303660205,174769571,jpg,cc-by,joergmlpts
 Alisma lanceolatum,303660230,174769571,jpg,cc-by,joergmlpts
 Alisma lanceolatum,303660258,174769571,jpg,cc-by,joergmlpts
 Alisma lanceolatum,303660278,174769571,jpg,cc-by,joergmlpts
-Alisma triviale,305219912,175617732,jpeg,cc-by-nc,kendalloei
-Alisma triviale,305219672,175617732,jpg,cc-by-nc,kendalloei
-Alisma triviale,305219461,175617732,jpg,cc-by-nc,kendalloei
-Alisma triviale,305219938,175617732,jpeg,cc-by-nc,kendalloei
-Alisma triviale,317592914,175617732,png,cc-by-nc,kendalloei
+Alisma triviale,305219912,175617732,jpeg,cc-by,kendalloei
+Alisma triviale,305219672,175617732,jpg,cc-by,kendalloei
+Alisma triviale,305219461,175617732,jpg,cc-by,kendalloei
+Alisma triviale,305219938,175617732,jpeg,cc-by,kendalloei
+Alisma triviale,317592914,175617732,png,cc-by,kendalloei
 Allenrolfea occidentalis,248130000,144557844,jpg,cc-by-nc,Tony Iwane
 Allenrolfea occidentalis,415290051,233663208,jpeg,cc-by-nc,Ulysses M
 Allenrolfea occidentalis,415290102,233663208,jpeg,cc-by-nc,Ulysses M
@@ -257,8 +257,8 @@ Allium serra,17053204,11911715,jpg,cc-by-nc,Remington Tengs Jackson
 Allium serra,17053239,11911715,jpg,cc-by-nc,Remington Tengs Jackson
 Allium serra,17053219,11911715,jpg,cc-by-nc,Remington Tengs Jackson
 Allium serra,119047111,72958534,jpg,cc-by-nc,Tony Iwane
-Allium sharsmithiae,7809017,6216309,jpeg,cc-by-nc,Joey Santore
-Allium sharsmithiae,7809020,6216309,jpeg,cc-by-nc,Joey Santore
+Allium sharsmithiae,7809017,6216309,jpeg,cc-by,Joey Santore
+Allium sharsmithiae,7809020,6216309,jpeg,cc-by,Joey Santore
 Allium sharsmithiae,378045763,213904921,jpeg,cc-by-nc,Cat Chang
 Allium sharsmithiae,270150039,156241502,jpeg,cc0
 Allium sharsmithiae,270150078,156241502,jpeg,cc0
@@ -326,6 +326,7 @@ Amaranthus hybridus,427180147,239822492,jpg,cc-by-nc,chotchki
 Amaranthus hybridus,551666904,305937259,jpg,cc-by-nc,Ken W
 Amaranthus powellii,424220525,238308952,jpg,cc-by-nc,eleggua
 Amaranthus powellii,528662236,293740270,jpg,cc-by-nc,m3njo3y
+Amaranthus powellii,732617876,399322332,jpg,cc-by-nc,Nicholas Lujan
 Amaranthus retroflexus,144157152,87193654,jpg,cc-by-nc,elkhorn4
 Amaranthus retroflexus,96723988,60485641,jpg,cc-by-nc,madelinerohner
 Amaranthus retroflexus,417950400,235043686,jpeg,cc-by-nc,Alan Siegel
@@ -386,7 +387,7 @@ Anaphalis margaritacea,47415814,30351850,jpeg,cc-by-nc,Morgan Cantrell
 Anaphalis margaritacea,482800718,268586032,jpeg,cc-by-nc,Sarab Seth
 Anaphalis margaritacea,220881155,129931453,jpeg,cc-by,Eric Knight
 Anaphalis margaritacea,220881163,129931453,jpeg,cc-by,Eric Knight
-Ancistrocarphus filagineus,7808970,6216298,jpeg,cc-by-nc,Joey Santore
+Ancistrocarphus filagineus,7808970,6216298,jpeg,cc-by,Joey Santore
 Ancistrocarphus filagineus,270360600,156355339,jpeg,cc0
 Ancistrocarphus filagineus,270360619,156355339,jpeg,cc0
 Ancistrocarphus filagineus,126496584,77351897,jpg,cc-by-nc,steve-beatty
@@ -552,8 +553,8 @@ Arctostaphylos manzanita subsp. laevigata,6129899,5011964,jpeg,cc-by-nc,kevinhin
 Arctostaphylos manzanita subsp. manzanita,32199436,20869768,jpg,cc-by-nc,Morgan Stickrod
 Arctostaphylos manzanita subsp. manzanita,32199450,20869768,jpg,cc-by-nc,Morgan Stickrod
 Arctostaphylos manzanita subsp. manzanita,32199442,20869768,jpg,cc-by-nc,Morgan Stickrod
-Arctostaphylos manzanita subsp. manzanita,30869857,20000204,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Arctostaphylos manzanita subsp. manzanita,350901434,199023667,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Arctostaphylos manzanita subsp. manzanita,30869857,20000204,jpg,cc0
+Arctostaphylos manzanita subsp. manzanita,350901434,199023667,jpg,cc0
 Arctostaphylos pallida,255707442,148483135,jpg,cc-by-nc,Robin Gwen Agarwal
 Arctostaphylos pallida,255707455,148483135,jpg,cc-by-nc,Robin Gwen Agarwal
 Arctostaphylos pallida,255707465,148483135,jpg,cc-by-nc,Robin Gwen Agarwal
@@ -615,10 +616,10 @@ Asarum caudatum,17565249,12223340,jpg,cc-by-nc,tgran
 Asarum caudatum,17565254,12223340,jpg,cc-by-nc,tgran
 Asarum caudatum,17565246,12223340,jpg,cc-by-nc,tgran
 Asclepias californica,184886535,109673685,jpg,cc-by-nc,Cat Chang
-Asclepias californica,65140804,41083549,jpg,cc-by-nc,Joey Santore
-Asclepias californica,65140811,41083549,jpeg,cc-by-nc,Joey Santore
-Asclepias californica,65140815,41083549,jpeg,cc-by-nc,Joey Santore
-Asclepias californica,65140824,41083549,jpeg,cc-by-nc,Joey Santore
+Asclepias californica,65140804,41083549,jpg,cc-by,Joey Santore
+Asclepias californica,65140811,41083549,jpeg,cc-by,Joey Santore
+Asclepias californica,65140815,41083549,jpeg,cc-by,Joey Santore
+Asclepias californica,65140824,41083549,jpeg,cc-by,Joey Santore
 Asclepias cordifolia,266455427,154222838,jpeg,cc-by,Ken-ichi Ueda
 Asclepias cordifolia,266455402,154222818,jpeg,cc-by,Ken-ichi Ueda
 Asclepias cordifolia,368678889,208378704,jpeg,cc-by,Ken-ichi Ueda
@@ -653,6 +654,7 @@ Aspidotis californica,395439028,223194232,jpg,cc-by-nc,Matt Reala
 Aspidotis californica,395444338,223194232,jpg,cc-by-nc,Matt Reala
 Aspidotis californica,297874566,171648347,jpg,cc-by-nc,Hubert Szczygieł
 Aspidotis californica,297874538,171648347,jpg,cc-by-nc,Hubert Szczygieł
+Aspidotis californica,768327655,417131950,jpg,cc-by-nc,cspeck
 Astragalus asymmetricus,170660999,102128155,jpeg,cc-by-nc,zednick17
 Astragalus asymmetricus,183077948,108706132,jpg,cc-by-nc,Michael A. Voeltz
 Astragalus asymmetricus,183077960,108706132,jpg,cc-by-nc,Michael A. Voeltz
@@ -812,7 +814,7 @@ Berberis pinnata subsp. pinnata,5178246,4310518,jpeg,cc-by-nc,Tri Do
 Berberis pinnata subsp. pinnata,5178258,4310518,jpeg,cc-by-nc,Tri Do
 Berberis pinnata subsp. pinnata,5178262,4310518,jpeg,cc-by-nc,Tri Do
 Berberis pinnata subsp. pinnata,5178267,4310518,jpeg,cc-by-nc,Tri Do
-Berberis pinnata subsp. pinnata,64223303,40526314,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Berberis pinnata subsp. pinnata,64223303,40526314,jpg,cc0
 Berula erecta,382279864,216172105,jpg,cc-by-nc,izi_lizard
 Berula erecta,382279836,216172105,jpg,cc-by-nc,izi_lizard
 Berula erecta,83196780,52338912,jpeg,cc-by-nc,Jordan Yee
@@ -857,8 +859,8 @@ Blitum nuttallianum,478823601,266492996,jpg,cc-by-nc,Cat Chang
 Blitum nuttallianum,478823607,266492996,jpg,cc-by-nc,Cat Chang
 Blitum nuttallianum,478824056,266493205,jpg,cc-by-nc,Cat Chang
 Blitum nuttallianum,478824053,266493205,jpg,cc-by-nc,Cat Chang
-Boechera breweri subsp. breweri,119759273,73362624,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Boechera breweri subsp. breweri,119761405,73362624,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Boechera breweri subsp. breweri,119759273,73362624,jpg,cc0
+Boechera breweri subsp. breweri,119761405,73362624,jpg,cc0
 Boechera breweri subsp. breweri,61272427,38542643,jpeg,cc-by-nc,Jacob Martin
 Boechera breweri subsp. breweri,61272444,38542643,jpeg,cc-by-nc,Jacob Martin
 Boechera breweri subsp. breweri,61272495,38542683,jpeg,cc-by-nc,Jacob Martin
@@ -891,7 +893,7 @@ Brassica nigra,469817123,261504270,jpg,cc-by-nc,nivritik
 Brassica nigra,5876982,4840764,jpg,cc-by-nc,Tri Do
 Brassica nigra,175440133,104672065,jpeg,cc-by,Franco Folini
 Brassica rapa,773227,613448,jpg,cc-by-nc,Philip B. Stark
-Brassica rapa,256011547,148548009,jpg,cc-by-nc,rachelahouser
+Brassica rapa,256011547,148548009,jpg,cc-by-nc,Rachel Houser
 Brassica rapa,356665964,201994506,jpg,cc-by-nc,josharmo
 Brassica rapa,272242773,152114821,jpg,cc-by-nc,ekcenteno
 Brassica rapa,180827181,107506990,jpg,cc-by-nc,megumickd
@@ -993,8 +995,8 @@ Calamagrostis rubescens,710294385,387867527,jpg,cc-by-nc,David Gowen
 Calandrinia breweri,1772098,1431890,jpg,cc-by-nc,dbenner69
 Calandrinia breweri,860411,683345,JPG,cc-by-nc,kevinhintsa
 Calandrinia breweri,191243818,113185757,jpg,cc-by-nc,Chloe Novak
-Calandrinia breweri,36132479,23320079,jpeg,cc-by-nc,Joey Santore
-Calandrinia breweri,36132491,23320079,jpeg,cc-by-nc,Joey Santore
+Calandrinia breweri,36132479,23320079,jpeg,cc-by,Joey Santore
+Calandrinia breweri,36132491,23320079,jpeg,cc-by,Joey Santore
 Calandrinia menziesii,473796649,263710232,jpg,cc-by-nc,Tony Iwane
 Calandrinia menziesii,477687576,265897646,jpeg,cc-by,Alan Rockefeller
 Calandrinia menziesii,477687604,265897646,jpeg,cc-by,Alan Rockefeller
@@ -1072,8 +1074,8 @@ Calycadenia truncata,43932262,28193495,jpg,cc-by-nc,steve-beatty
 Calystegia malacophylla subsp. pedicellata,366726873,207333044,jpg,cc-by-nc,Cat Chang
 Calystegia malacophylla subsp. pedicellata,181746770,107998778,jpg,cc-by-nc,Cat Chang
 Calystegia malacophylla subsp. pedicellata,181746790,107998778,jpg,cc-by-nc,Cat Chang
-Calystegia malacophylla subsp. pedicellata,285199482,164805752,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Calystegia malacophylla subsp. pedicellata,285201120,164805752,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Calystegia malacophylla subsp. pedicellata,285199482,164805752,jpg,cc0
+Calystegia malacophylla subsp. pedicellata,285201120,164805752,jpg,cc0
 Calystegia purpurata subsp. purpurata,69473224,43803823,jpg,cc-by-nc,stabenowschoolhouse
 Calystegia purpurata subsp. purpurata,298312130,171885245,jpg,cc-by-nc,Lisa Paterson
 Calystegia purpurata subsp. purpurata,298312158,171885245,jpg,cc-by-nc,Lisa Paterson
@@ -1348,7 +1350,7 @@ Centromadia fitchii,161978489,97399966,jpg,cc-by,joergmlpts
 Centromadia fitchii,161978506,97399966,jpg,cc-by,joergmlpts
 Centromadia fitchii,161978513,97399966,jpg,cc-by,joergmlpts
 Centromadia fitchii,161978530,97399966,jpg,cc-by,joergmlpts
-Centromadia fitchii,230280071,135020283,jpg,cc-by-nc,rachelahouser
+Centromadia fitchii,230280071,135020283,jpg,cc-by-nc,Rachel Houser
 Centromadia parryi subsp. congdonii,368742375,208410381,jpeg,cc-by-nc,Sarah Wang
 Centromadia parryi subsp. congdonii,368742397,208410381,jpeg,cc-by-nc,Sarah Wang
 Centromadia parryi subsp. congdonii,368742420,208410381,jpeg,cc-by-nc,Sarah Wang
@@ -1427,7 +1429,7 @@ Chenopodium pratericola,214794102,126583681,jpg,cc-by,Ken-ichi Ueda
 Chenopodium rubrum,564331970,312555819,jpg,cc-by-nc,Ross Millikan
 Chenopodium vulvaria,676703321,370428682,jpg,cc-by-nc,nfrishberg
 Chenopodium vulvaria,712171523,388823977,jpg,cc-by-nc,Roger Stephens
-Chlorogalum pomeridianum var. pomeridianum,455507472,254320896,jpeg,cc-by-nc,Joseph D Kurtz
+Chlorogalum pomeridianum var. pomeridianum,455507472,254320896,jpeg,cc-by,Joseph D Kurtz
 Chlorogalum pomeridianum var. pomeridianum,15451973,10975009,jpg,cc-by,Mark Wagner
 Chlorogalum pomeridianum var. pomeridianum,393850394,222346364,jpg,cc-by-nc,susibeez
 Chlorogalum pomeridianum var. pomeridianum,393850419,222346364,jpg,cc-by-nc,susibeez
@@ -1604,7 +1606,7 @@ Claytonia exigua subsp. exigua,3346333,2922220,jpg,cc-by-nc,Damon Tighe
 Claytonia exigua subsp. exigua,3346330,2922220,jpg,cc-by-nc,Damon Tighe
 Claytonia exigua subsp. exigua,3346331,2922220,jpg,cc-by-nc,Damon Tighe
 Claytonia exigua subsp. exigua,3343467,2920289,jpg,cc-by-nc,Damon Tighe
-Claytonia gypsophiloides,7809013,6216308,jpeg,cc-by-nc,Joey Santore
+Claytonia gypsophiloides,7809013,6216308,jpeg,cc-by,Joey Santore
 Claytonia gypsophiloides,297407486,171399705,jpg,cc-by-nc,Hubert Szczygieł
 Claytonia gypsophiloides,297407453,171399705,jpg,cc-by-nc,Hubert Szczygieł
 Claytonia gypsophiloides,297407422,171399705,jpg,cc-by-nc,Hubert Szczygieł
@@ -2075,7 +2077,7 @@ Delphinium patens subsp. patens,7230696,5814848,jpg,cc-by-nc,Donna Pomeroy
 Delphinium patens subsp. patens,7230700,5814848,jpg,cc-by-nc,Donna Pomeroy
 Delphinium patens subsp. patens,18644265,12848645,jpeg,cc-by-nc,Morgan Cantrell
 Delphinium variegatum subsp. variegatum,279441631,161658822,jpg,cc-by-nc,Elizabeth Boegel
-Delphinium variegatum subsp. variegatum,40345833,26009540,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Delphinium variegatum subsp. variegatum,40345833,26009540,jpg,cc0
 Delphinium variegatum subsp. variegatum,186803710,110709180,jpg,cc-by-nc,steve-beatty
 Delphinium variegatum subsp. variegatum,186803724,110709180,jpg,cc-by-nc,steve-beatty
 Delphinium variegatum subsp. variegatum,186803736,110709180,jpg,cc-by-nc,steve-beatty
@@ -2492,7 +2494,7 @@ Erigeron canadensis,164517028,98249412,jpeg,cc-by-nc,Kelly Crumrin
 Erigeron canadensis,225146513,132227944,jpg,cc-by-nc,rsoren
 Erigeron canadensis,224475751,131868753,jpg,cc-by-nc,Alan Siegel
 Erigeron canadensis,224475758,131868753,jpg,cc-by-nc,Alan Siegel
-Erigeron foliosus var. franciscensis,294584180,169891078,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Erigeron foliosus var. franciscensis,294584180,169891078,jpg,cc0
 Erigeron foliosus var. franciscensis,391278415,220971767,jpeg,cc-by-nc,steve-beatty
 Erigeron foliosus var. franciscensis,391278439,220971767,jpeg,cc-by-nc,steve-beatty
 Erigeron foliosus var. franciscensis,206969992,122253415,jpg,cc-by-nc,steve-beatty
@@ -2592,7 +2594,7 @@ Eriophyllum jepsonii,73233455,46174507,jpeg,cc-by-nc,Andrea Wuenschel
 Eriophyllum jepsonii,376447751,213019752,jpeg,cc-by-nc,steve-beatty
 Eriophyllum jepsonii,376447842,213019752,jpeg,cc-by-nc,steve-beatty
 Eriophyllum jepsonii,376447886,213019752,jpeg,cc-by-nc,steve-beatty
-Eriophyllum lanatum var. achilleoides,75814194,47796125,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Eriophyllum lanatum var. achilleoides,75814194,47796125,jpg,cc0
 Eriophyllum lanatum var. achilleoides,381223344,215612788,jpg,cc-by,joergmlpts
 Eriophyllum lanatum var. achilleoides,381223384,215612788,jpg,cc-by,joergmlpts
 Eriophyllum lanatum var. achilleoides,381223414,215612788,jpg,cc-by,joergmlpts
@@ -2697,7 +2699,7 @@ Erythranthe nasuta,281919912,163021790,jpg,cc-by-nc,Dianne Lake
 Erythranthe nasuta,286349308,165423111,jpeg,cc-by,Ken-ichi Ueda
 Eschscholzia caespitosa,538807665,299085230,jpg,cc-by-nc,scion882
 Eschscholzia caespitosa,538807714,299085230,jpg,cc-by-nc,scion882
-Eschscholzia caespitosa,691044225,377847101,jpg,cc-by-nc,diybiotech
+Eschscholzia caespitosa,691044225,377847101,jpg,cc-by-nc,Nick
 Eschscholzia caespitosa,691475913,378097264,jpg,cc-by,Lia Keener
 Eschscholzia californica,18092850,12528716,jpg,cc-by-nc,Tony Iwane
 Eschscholzia californica,191491337,113334521,jpeg,cc-by-nc,Damon Tighe
@@ -2744,7 +2746,7 @@ Euphorbia maculata,76110740,47978879,jpg,cc-by-nc,Cat Chang
 Euphorbia maculata,76110757,47978879,jpg,cc-by-nc,Cat Chang
 Euphorbia maculata,41077053,26452448,jpg,cc0
 Euphorbia maculata,157281226,94788952,jpeg,cc-by-nc,Damon Tighe
-Euphorbia oblongata,90340047,56645921,jpg,cc-by-nc,rachelahouser
+Euphorbia oblongata,90340047,56645921,jpg,cc-by-nc,Rachel Houser
 Euphorbia oblongata,18092811,12528706,jpg,cc-by-nc,Tony Iwane
 Euphorbia oblongata,5842109,4793042,jpeg,cc-by-nc,Donna Pomeroy
 Euphorbia oblongata,273042247,157953236,jpg,cc-by-nc,urbanbird
@@ -2770,8 +2772,8 @@ Euphorbia serpillifolia subsp. serpillifolia,307615360,176906721,jpg,cc-by-nc,Di
 Euphorbia serpillifolia subsp. serpillifolia,307615406,176906721,jpg,cc-by-nc,Dianne Lake
 Euphorbia serpillifolia subsp. serpillifolia,10345844,7855001,jpeg,cc-by,Ken-ichi Ueda
 Euphorbia spathulata,14716795,10563589,jpg,cc-by-nc,Kenneth Rangel
-Euphorbia spathulata,122461969,74894168,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Euphorbia spathulata,122462995,74894168,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Euphorbia spathulata,122461969,74894168,jpg,cc0
+Euphorbia spathulata,122462995,74894168,jpg,cc0
 Euphorbia spathulata,389301362,219914989,jpg,cc-by-nc,Cat Chang
 Euphorbia spathulata,185244625,109864927,jpg,cc-by-nc,Helen Hancock
 Eurybia radulina,1561815,1240365,JPG,cc-by-nc,kevinhintsa
@@ -2904,11 +2906,11 @@ Fritillaria agrestis,34603301,22342011,jpg,cc-by-nc,Morgan Stickrod
 Fritillaria agrestis,34603261,22342011,jpg,cc-by-nc,Morgan Stickrod
 Fritillaria agrestis,34646385,22342011,jpeg,cc-by-nc,Morgan Stickrod
 Fritillaria agrestis,34646386,22342011,jpeg,cc-by-nc,Morgan Stickrod
-Fritillaria falcata,35161535,22691240,jpeg,cc-by-nc,Joey Santore
-Fritillaria falcata,35161555,22691240,jpeg,cc-by-nc,Joey Santore
-Fritillaria falcata,16098358,11309464,jpeg,cc-by-nc,Joey Santore
-Fritillaria falcata,16098369,11309464,jpeg,cc-by-nc,Joey Santore
-Fritillaria falcata,16098379,11309464,jpeg,cc-by-nc,Joey Santore
+Fritillaria falcata,35161535,22691240,jpeg,cc-by,Joey Santore
+Fritillaria falcata,35161555,22691240,jpeg,cc-by,Joey Santore
+Fritillaria falcata,16098358,11309464,jpeg,cc-by,Joey Santore
+Fritillaria falcata,16098369,11309464,jpeg,cc-by,Joey Santore
+Fritillaria falcata,16098379,11309464,jpeg,cc-by,Joey Santore
 Fritillaria liliacea,357129484,202232413,jpg,cc-by-nc,Dianne Lake
 Fritillaria liliacea,357129507,202232413,jpg,cc-by-nc,Dianne Lake
 Fritillaria liliacea,357129533,202232413,jpeg,cc-by-nc,Dianne Lake
@@ -2956,14 +2958,15 @@ Galium triflorum,359654839,203550243,jpg,cc-by-nc,amv09_24
 Galium triflorum,359654855,203550243,jpg,cc-by-nc,amv09_24
 Galium triflorum,385423941,217839435,jpg,cc0
 Galium triflorum,32187,17334,jpg,cc-by,Ken-ichi Ueda
+Gamochaeta pensylvanica,650632969,356762586,jpg,cc-by,marqjarq
 Gamochaeta ustulata,180324957,107239938,jpg,cc-by-nc,Damon Tighe
 Gamochaeta ustulata,180324967,107239938,jpg,cc-by-nc,Damon Tighe
 Gamochaeta ustulata,176723103,105324972,jpg,cc-by-nc,brentbonifacio
 Gamochaeta ustulata,176723117,105324972,jpg,cc-by-nc,brentbonifacio
 Gamochaeta ustulata,176723125,105324972,jpg,cc-by-nc,brentbonifacio
 Garrya elliptica,6114760,5002024,jpeg,cc-by-nc,jennroe
-Garrya elliptica,348744523,197936804,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Garrya elliptica,348749740,197936804,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Garrya elliptica,348744523,197936804,jpg,cc0
+Garrya elliptica,348749740,197936804,jpg,cc0
 Garrya elliptica,2598186,2341210,jpg,cc-by,Ken-ichi Ueda
 Garrya elliptica,78131,48658,jpg,cc-by,Ken-ichi Ueda
 Garrya flavescens,279067245,161452929,jpg,cc-by,Cricket Raspet
@@ -3165,8 +3168,8 @@ Helianthus annuus,136857358,83335706,jpg,cc-by-nc,Naomi Vinbury
 Helianthus californicus,9726747,7472593,jpg,cc-by-nc,Tony Iwane
 Helianthus californicus,9726746,7472593,jpg,cc-by-nc,Tony Iwane
 Helianthus californicus,9726750,7472593,jpg,cc-by-nc,Tony Iwane
-Helianthus californicus,90200317,56595096,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Helianthus californicus,90201006,56595096,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Helianthus californicus,90200317,56595096,jpg,cc0
+Helianthus californicus,90201006,56595096,jpg,cc0
 Helianthus gracilentus,186149585,110357523,jpg,cc-by-nc,sherrymcc
 Helianthus gracilentus,186151684,110357523,jpg,cc-by-nc,sherrymcc
 Helianthus gracilentus,40197402,25917184,jpg,cc-by-nc,johnwmyles
@@ -3179,7 +3182,7 @@ Heliotropium curassavicum var. oculatum,152839617,92316226,jpeg,cc-by-nc,Shane H
 Heliotropium curassavicum var. oculatum,152839660,92316226,jpeg,cc-by-nc,Shane Hanofee
 Helminthotheca echioides,56119276,35580847,jpg,cc-by-nc,zammeramz
 Helminthotheca echioides,56119288,35580847,jpg,cc-by-nc,zammeramz
-Helminthotheca echioides,53773638,34188154,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Helminthotheca echioides,53773638,34188154,jpg,cc0
 Helminthotheca echioides,55500290,35212150,jpeg,cc-by-nc,Randy Huey
 Helminthotheca echioides,55500297,35212150,jpeg,cc-by-nc,Randy Huey
 Hemizonia congesta subsp. lutescens,50352436,32123729,jpeg,cc-by,D Defreese
@@ -3220,7 +3223,7 @@ Hesperocnide tenella,268020100,155080126,jpg,cc-by-nc,Cat Chang
 Hesperocyparis macrocarpa,37513269,24259846,jpeg,cc-by-nc,Damon Tighe
 Hesperocyparis macrocarpa,37513391,24259846,jpeg,cc-by-nc,Damon Tighe
 Hesperocyparis macrocarpa,52597571,33486864,jpeg,cc-by-nc,harjasraj
-Hesperocyparis macrocarpa,89293083,56052252,jpg,cc-by-nc,rachelahouser
+Hesperocyparis macrocarpa,89293083,56052252,jpg,cc-by-nc,Rachel Houser
 Hesperocyparis macrocarpa,140715949,85518681,jpg,cc-by-nc,Alex Binck
 Hesperocyparis sargentii,354122630,200687708,jpeg,cc-by-nc,lolabotanica
 Hesperocyparis sargentii,354122640,200687708,jpeg,cc-by-nc,lolabotanica
@@ -3280,9 +3283,9 @@ Heuchera micrantha,82452584,51880738,jpg,cc-by-nc,jkuo
 Heuchera micrantha,283544774,162902238,jpg,cc-by-nc,jasminehirsch
 Heuchera micrantha,283544827,162902238,jpg,cc-by-nc,jasminehirsch
 Heuchera micrantha,283544894,162902238,jpg,cc-by-nc,jasminehirsch
-Hibiscus lasiocarpos var. occidentalis,8023497,6361483,jpeg,cc-by-nc,Joey Santore
-Hibiscus lasiocarpos var. occidentalis,8023506,6361483,jpeg,cc-by-nc,Joey Santore
-Hibiscus lasiocarpos var. occidentalis,8023512,6361483,jpeg,cc-by-nc,Joey Santore
+Hibiscus lasiocarpos var. occidentalis,8023497,6361483,jpeg,cc-by,Joey Santore
+Hibiscus lasiocarpos var. occidentalis,8023506,6361483,jpeg,cc-by,Joey Santore
+Hibiscus lasiocarpos var. occidentalis,8023512,6361483,jpeg,cc-by,Joey Santore
 Hibiscus lasiocarpos var. occidentalis,423100338,237717349,jpeg,cc-by-nc,kevinhintsa
 Hibiscus lasiocarpos var. occidentalis,423101971,237717349,jpeg,cc-by-nc,kevinhintsa
 Hieracium albiflorum,79521536,50080225,jpg,cc-by-nc,steve-beatty
@@ -3552,8 +3555,8 @@ Keckiella breviflora var. breviflora,404359508,221621514,jpeg,cc-by-nc,Richard H
 Keckiella corymbosa,401446134,226361535,jpg,cc0
 Keckiella corymbosa,401446163,226361535,jpg,cc0
 Keckiella corymbosa,401446204,226361535,jpg,cc0
-Keckiella corymbosa,88360104,55489198,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Keckiella corymbosa,88363293,55489198,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Keckiella corymbosa,88360104,55489198,jpg,cc0
+Keckiella corymbosa,88363293,55489198,jpg,cc0
 Kickxia elatine,45600947,29224432,jpg,cc-by-nc,Damon Tighe
 Kickxia elatine,45600934,29224432,jpg,cc-by-nc,Damon Tighe
 Kickxia elatine,45600931,29224432,jpg,cc-by-nc,Damon Tighe
@@ -3757,7 +3760,7 @@ Lepidium latifolium,212408146,125259641,jpeg,cc-by-nc,tmanzanillo
 Lepidium latifolium,2185355,1803643,jpg,cc-by-nc,wanderingfalcon
 Lepidium latifolium,3683074,3183466,jpeg,cc-by-nc,Cat Chang
 Lepidium latifolium,3683111,3183466,jpeg,cc-by-nc,Cat Chang
-Lepidium latifolium,86883242,54598371,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Lepidium latifolium,86883242,54598371,jpg,cc0
 Lepidium latipes,478824725,266493552,jpg,cc-by-nc,Cat Chang
 Lepidium latipes,478824722,266493552,jpg,cc-by-nc,Cat Chang
 Lepidium latipes,479213303,266709309,jpg,cc-by,Ken-ichi Ueda
@@ -3785,7 +3788,7 @@ Lepidium strictum,138487255,84269825,jpg,cc-by,Isaac Krone
 Lepidium strictum,138487260,84269825,jpg,cc-by,Isaac Krone
 Leptochloa fusca subsp. uninervia,551464258,305832117,jpg,cc-by-nc,Avery Hansen
 Leptochloa fusca subsp. uninervia,551464313,305832117,jpg,cc-by-nc,Avery Hansen
-Leptosiphon ambiguus,7820593,6224381,jpeg,cc-by-nc,Joey Santore
+Leptosiphon ambiguus,7820593,6224381,jpeg,cc-by,Joey Santore
 Leptosiphon ambiguus,370207556,209200742,jpg,cc-by-nc,Helen Hancock
 Leptosiphon ambiguus,370207561,209200742,jpg,cc-by-nc,Helen Hancock
 Leptosiphon ambiguus,376412077,209088597,jpeg,cc-by-nc,nfrishberg
@@ -3952,10 +3955,10 @@ Lomatium macrocarpum,259075341,150269601,jpeg,cc-by,Ken-ichi Ueda
 Lomatium macrocarpum,259075356,150269601,jpeg,cc-by,Ken-ichi Ueda
 Lomatium macrocarpum,759791,603270,JPG,cc-by,John Hibbard
 Lomatium macrocarpum,759794,603270,JPG,cc-by,John Hibbard
-Lomatium nudicaule,198481602,117520452,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Lomatium nudicaule,198482866,117520452,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Lomatium nudicaule,198482870,117520452,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Lomatium nudicaule,198482876,117520452,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Lomatium nudicaule,198481602,117520452,jpg,cc0
+Lomatium nudicaule,198482866,117520452,jpg,cc0
+Lomatium nudicaule,198482870,117520452,jpg,cc0
+Lomatium nudicaule,198482876,117520452,jpg,cc0
 Lomatium nudicaule,200813205,118830282,jpeg,cc-by-nc,Isaac Kreger
 Lomatium utriculatum,3088427,2736427,JPG,cc-by-nc,kevinhintsa
 Lomatium utriculatum,3088457,2736427,JPG,cc-by-nc,kevinhintsa
@@ -4038,11 +4041,11 @@ Lupinus formosus var. formosus,101173772,63104038,jpg,cc-by-nc,Chloe Novak
 Lupinus formosus var. formosus,101173902,63104038,jpg,cc-by-nc,Chloe Novak
 Lupinus formosus var. formosus,101174814,63104038,jpg,cc-by-nc,Chloe Novak
 Lupinus formosus var. formosus,449472063,251223661,jpeg,cc-by-nc,Chris McCarron
-Lupinus latifolius var. latifolius,196689795,116516295,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Lupinus latifolius var. latifolius,196690070,116516295,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Lupinus latifolius var. latifolius,196689795,116516295,jpg,cc0
+Lupinus latifolius var. latifolius,196690070,116516295,jpg,cc0
 Lupinus latifolius var. latifolius,395843692,215724185,jpg,cc-by-nc,quetzales
-Lupinus latifolius var. latifolius,115214162,70826826,jpg,cc-by-nc,rachelahouser
-Lupinus latifolius var. latifolius,368285549,208174019,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Lupinus latifolius var. latifolius,115214162,70826826,jpg,cc-by-nc,Rachel Houser
+Lupinus latifolius var. latifolius,368285549,208174019,jpg,cc0
 Lupinus microcarpus var. densiflorus,248260848,144624527,jpeg,cc-by-nc,emmashelton
 Lupinus microcarpus var. densiflorus,283163469,163701445,jpg,cc-by-nc,@kinglet749
 Lupinus microcarpus var. densiflorus,488407086,271518998,jpg,cc-by-nc,annbrown
@@ -4129,8 +4132,8 @@ Lythrum tribracteatum,422857349,237587551,jpeg,cc-by-nc,Morgan Stickrod
 Lythrum tribracteatum,422857352,237587551,jpeg,cc-by-nc,Morgan Stickrod
 Lythrum tribracteatum,422857353,237587551,jpeg,cc-by-nc,Morgan Stickrod
 Lythrum tribracteatum,144187002,87453008,jpg,cc-by,crothfels
-Madia elegans,121231582,74195462,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Madia elegans,121234054,74195462,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Madia elegans,121231582,74195462,jpg,cc0
+Madia elegans,121234054,74195462,jpg,cc0
 Madia elegans,50352195,32123626,jpeg,cc-by,D Defreese
 Madia elegans,50352226,32123626,jpeg,cc-by,D Defreese
 Madia elegans,50352255,32123626,jpeg,cc-by,D Defreese
@@ -4313,7 +4316,7 @@ Mentha pulegium,9035112,7041656,jpg,cc-by-nc,karynlynn
 Mentha pulegium,9035109,7041656,jpg,cc-by-nc,karynlynn
 Mentha pulegium,80092520,50441374,jpg,cc-by-nc,Lyle Gordon
 Mentha pulegium,88602041,52289375,jpg,cc-by-nc,hoppes1
-Mentha pulegium,320060598,183452270,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Mentha pulegium,320060598,183452270,jpg,cc0
 Mentha spicata,318340967,182567909,jpeg,cc-by-nc,lailoo
 Mentha spicata,21675826,14550861,jpeg,cc-by-nc,hummingbird88
 Mentha spicata,479397983,266807968,jpg,cc-by-nc,iloveplantsalot100
@@ -4461,7 +4464,7 @@ Muilla maritima,261431523,151511095,jpeg,cc-by,D Defreese
 Muilla maritima,268398103,155282810,jpg,cc-by-nc,Dianne Lake
 Myoporum laetum,282121172,162583650,jpeg,cc-by-nc,Rachel Miller
 Myoporum laetum,282232003,162583650,jpeg,cc-by-nc,Rachel Miller
-Myoporum laetum,182007203,108135813,jpg,cc-by-nc,jocelynzornsux
+Myoporum laetum,182007203,108135813,jpg,cc-by-nc,Jo
 Myoporum laetum,278741730,161270910,jpeg,cc-by-nc,lumoon
 Myoporum laetum,222195195,130636279,jpg,cc-by-nc,jhada
 Myosotis latifolia,108045067,66947594,jpeg,cc-by,Alan Rockefeller
@@ -4515,9 +4518,9 @@ Narcissus pseudonarcissus,115378629,70917857,jpg,cc-by-nc,steve-beatty
 Narcissus pseudonarcissus,110151215,68080297,jpeg,cc-by-nc,Christina Lew McLain
 Narcissus pseudonarcissus,126466840,73674230,jpg,cc-by-nc,dorenstein
 Narcissus pseudonarcissus,358813128,203111691,jpg,cc-by-nc,asha-n
-Narcissus tazetta,5944584,4888330,jpg,cc-by-nc,kendalloei
-Narcissus tazetta,5944586,4888330,jpg,cc-by-nc,kendalloei
-Narcissus tazetta,5944583,4888330,jpg,cc-by-nc,kendalloei
+Narcissus tazetta,5944584,4888330,jpg,cc-by,kendalloei
+Narcissus tazetta,5944586,4888330,jpg,cc-by,kendalloei
+Narcissus tazetta,5944583,4888330,jpg,cc-by,kendalloei
 Narcissus tazetta,171135308,102385985,jpg,cc-by-nc,steve-beatty
 Narcissus tazetta,171135323,102385985,jpg,cc-by-nc,steve-beatty
 Nasturtium officinale,814169,646040,jpg,cc-by-nc,Brian Martin
@@ -4718,6 +4721,7 @@ Panicum capillare,409566411,230649975,jpeg,cc-by-nc,yellow-billedmagpie
 Panicum capillare,267866043,154993622,jpg,cc-by-nc,zharnenz
 Panicum capillare,711891931,388679048,jpg,cc-by-nc,scion882
 Panicum capillare,711891955,388679048,jpg,cc-by-nc,scion882
+Panicum capillare,629106790,345220481,jpg,cc-by,marqjarq
 Papaver californicum,196559138,116443258,jpg,cc-by-nc,Joan Hamilton
 Papaver californicum,196557656,116442887,jpg,cc-by-nc,Joan Hamilton
 Papaver californicum,196559499,116442887,jpg,cc-by-nc,Joan Hamilton
@@ -4765,8 +4769,8 @@ Pedicularis densiflora,352051047,199615031,jpg,cc-by-nc,eraofthesea
 Pedicularis densiflora,352051064,199615031,jpg,cc-by-nc,eraofthesea
 Pedicularis densiflora,352051078,199615031,jpg,cc-by-nc,eraofthesea
 Pedicularis densiflora,352051094,199615031,jpg,cc-by-nc,eraofthesea
-Pediomelum californicum,353925576,200586296,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Pediomelum californicum,353928554,200586296,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Pediomelum californicum,353925576,200586296,jpg,cc0
+Pediomelum californicum,353928554,200586296,jpg,cc0
 Pediomelum californicum,272998834,157926056,jpeg,cc-by-nc,kevinhintsa
 Pediomelum californicum,281814047,162963723,jpg,cc-by-nc,bugg
 Pediomelum californicum,281814110,162963723,jpg,cc-by-nc,bugg
@@ -4872,7 +4876,7 @@ Petrorhagia dubia,190996630,113045692,jpg,cc-by-nc,steve-beatty
 Petrorhagia dubia,190996650,113045692,jpg,cc-by-nc,steve-beatty
 Petrorhagia dubia,190996681,113045692,jpg,cc-by-nc,steve-beatty
 Petrorhagia dubia,190997769,113045692,jpg,cc-by-nc,steve-beatty
-Phacelia breweri,265588494,153751482,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Phacelia breweri,265588494,153751482,jpg,cc0
 Phacelia breweri,273874093,158469833,jpg,cc-by-nc,Susan Fawcett
 Phacelia breweri,273874041,158469833,jpg,cc-by-nc,Susan Fawcett
 Phacelia breweri,118637327,72734056,jpg,cc-by-nc,steve-beatty
@@ -4960,8 +4964,8 @@ Phoenix canariensis,111469603,68787920,jpeg,cc-by-nc,sandor_in
 Pholistoma auritum var. auritum,68925893,43230988,jpg,cc-by-nc,saundersbarney
 Pholistoma auritum var. auritum,31239947,20241133,jpg,cc-by,Ken-ichi Ueda
 Pholistoma auritum var. auritum,31239948,20241133,jpg,cc-by,Ken-ichi Ueda
-Pholistoma auritum var. auritum,70699874,44596342,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Pholistoma auritum var. auritum,70704519,44596342,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Pholistoma auritum var. auritum,70699874,44596342,jpg,cc0
+Pholistoma auritum var. auritum,70704519,44596342,jpg,cc0
 Pholistoma membranaceum,486079517,270292427,jpg,cc-by-nc,Gretchen Reynolds
 Pholistoma membranaceum,486079582,270292427,jpg,cc-by-nc,Gretchen Reynolds
 Pholistoma membranaceum,486079537,270292427,jpg,cc-by-nc,Gretchen Reynolds
@@ -5056,7 +5060,7 @@ Pistacia atlantica,480265378,267255385,jpeg,cc-by-nc,Peter McCluskey
 Pistacia atlantica,562072099,311367975,jpg,cc-by-nc,Ken W
 Pistacia atlantica,562072144,311367975,jpg,cc-by-nc,Ken W
 Pistacia atlantica,575265447,318306416,jpg,cc-by-nc,ggirlyy
-Pistacia atlantica,108711310,67305958,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Pistacia atlantica,108711310,67305958,jpg,cc0
 Pittosporum crassifolium,209263330,123521899,jpg,cc-by-nc,bruzzone
 Pittosporum crassifolium,209263570,123521899,jpg,cc-by-nc,bruzzone
 Pittosporum crassifolium,209263878,123521899,jpg,cc-by-nc,bruzzone
@@ -5128,8 +5132,8 @@ Plantago elongata,273068312,157968474,jpg,cc-by-nc,Robin Gwen Agarwal
 Plantago elongata,268398228,155282890,jpeg,cc-by-nc,Dianne Lake
 Plantago elongata,357824262,202592682,jpg,cc-by-nc,Cat Chang
 Plantago erecta,6969680,5634101,jpeg,cc-by-nc,Cat Chang
-Plantago erecta,180437116,107299388,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Plantago erecta,180437578,107299388,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Plantago erecta,180437116,107299388,jpg,cc0
+Plantago erecta,180437578,107299388,jpg,cc0
 Plantago erecta,263389351,152569085,jpg,cc-by-nc,Dean Lyons
 Plantago erecta,261137844,151354758,jpg,cc-by-nc,steve-beatty
 Plantago lanceolata,36323933,23456525,jpg,cc-by-nc,wanderingfalcon
@@ -5391,7 +5395,7 @@ Pseudognaphalium biolettii,284787896,164584085,jpeg,cc-by,Rupert Clayton
 Pseudognaphalium biolettii,311737521,179086466,jpg,cc-by-nc,Alan Siegel
 Pseudognaphalium biolettii,311737540,179086466,jpg,cc-by-nc,Alan Siegel
 Pseudognaphalium californicum,80934152,50953648,jpeg,cc-by-nc,ferdexists
-Pseudognaphalium californicum,84309631,53018641,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Pseudognaphalium californicum,84309631,53018641,jpg,cc0
 Pseudognaphalium californicum,409598901,230667844,jpg,cc-by-nc,David H. Gleit
 Pseudognaphalium californicum,264420993,153120209,jpg,cc-by-nc,Anthony Ye
 Pseudognaphalium californicum,169060214,101245213,jpg,cc-by-nc,Sabina Lucke Lawrence
@@ -5531,14 +5535,14 @@ Quercus palmeri,103533851,64402970,jpg,cc-by-nc,Cat Chang
 Quercus palmeri,103533876,64402970,jpg,cc-by-nc,Cat Chang
 Quercus palmeri,103533897,64402970,jpg,cc-by-nc,Cat Chang
 Quercus palmeri,103533994,64402970,jpg,cc-by-nc,Cat Chang
-Quercus parvula var. shrevei,34167529,22063205,jpeg,cc-by-nc,Joey Santore
-Quercus parvula var. shrevei,34167541,22063205,jpeg,cc-by-nc,Joey Santore
-Quercus parvula var. shrevei,34167550,22063205,jpeg,cc-by-nc,Joey Santore
-Quercus parvula var. shrevei,34167556,22063205,jpeg,cc-by-nc,Joey Santore
+Quercus parvula var. shrevei,34167529,22063205,jpeg,cc-by,Joey Santore
+Quercus parvula var. shrevei,34167541,22063205,jpeg,cc-by,Joey Santore
+Quercus parvula var. shrevei,34167550,22063205,jpeg,cc-by,Joey Santore
+Quercus parvula var. shrevei,34167556,22063205,jpeg,cc-by,Joey Santore
 Quercus parvula var. shrevei,176943240,105455816,jpeg,cc-by-nc,kiminca
 Quercus wislizeni var. frutescens,253295209,147208529,jpg,cc-by-nc,Roger Stephens
-Quercus wislizeni var. frutescens,352969192,200099514,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Quercus wislizeni var. frutescens,352975639,200099514,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Quercus wislizeni var. frutescens,352969192,200099514,jpg,cc0
+Quercus wislizeni var. frutescens,352975639,200099514,jpg,cc0
 Quercus wislizeni var. frutescens,44161695,28334892,jpg,cc-by,Michael Warner
 Quercus wislizeni var. frutescens,44161739,28334892,jpg,cc-by,Michael Warner
 Quercus wislizeni var. wislizeni,471962831,262785122,jpeg,cc-by,Alexander Wentworth
@@ -5552,8 +5556,8 @@ Rafinesquia californica,40550757,26134079,jpg,cc-by-nc,steve-beatty
 Rafinesquia californica,40550738,26134079,jpg,cc-by-nc,steve-beatty
 Rafinesquia californica,77107753,48594950,jpg,cc-by-nc,Nido Paras
 Ranunculus aquatilis var. aquatilis,1560850,1239545,JPG,cc-by-nc,kevinhintsa
-Ranunculus aquatilis var. aquatilis,276729857,160159390,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Ranunculus aquatilis var. aquatilis,276747511,160159390,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Ranunculus aquatilis var. aquatilis,276729857,160159390,jpg,cc0
+Ranunculus aquatilis var. aquatilis,276747511,160159390,jpg,cc0
 Ranunculus aquatilis var. aquatilis,511183358,284391794,jpg,cc-by-nc,Peter McCluskey
 Ranunculus aquatilis var. aquatilis,511183389,284391794,jpg,cc-by-nc,Peter McCluskey
 Ranunculus aquatilis var. diffusus,196457990,116384650,jpg,cc-by,Ken-ichi Ueda
@@ -5630,6 +5634,7 @@ Rhamnus ilicifolia,356360412,201837476,jpg,cc-by-nc,Alan Siegel
 Rhamnus ilicifolia,454313022,253700254,jpeg,cc-by-nc,scion882
 Rhaponticum repens,212350085,125228367,jpg,cc-by-nc,queeryecology
 Rhaponticum repens,219443992,129151643,jpeg,cc-by-nc,Bill Webb
+Rhaponticum repens,728049221,396979735,jpg,cc-by-nc,ThalassInk
 Rhinotropis californica,854116,678053,JPG,cc-by-nc,kevinhintsa
 Rhinotropis californica,72707592,45843114,jpeg,cc-by-nc,johnwmyles
 Rhinotropis californica,72707601,45843114,jpeg,cc-by-nc,johnwmyles
@@ -5717,8 +5722,8 @@ Rosa californica,51468773,32799844,png,cc-by-nc,gigaturtle
 Rosa californica,421419447,236842629,jpeg,cc-by-nc,gpexplorer
 Rosa californica,170177170,101867999,jpg,cc-by-nc,bhodder
 Rosa gymnocarpa,35709073,23034766,jpg,cc-by-nc,tigereyed
-Rosa gymnocarpa,70699626,44596287,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Rosa gymnocarpa,70705391,44596287,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Rosa gymnocarpa,70699626,44596287,jpg,cc0
+Rosa gymnocarpa,70705391,44596287,jpg,cc0
 Rosa gymnocarpa,309846909,178098290,jpg,cc-by-nc,feralotter
 Rosa gymnocarpa,309847089,178098290,jpg,cc-by-nc,feralotter
 Rosa rubiginosa,418400015,235276430,jpeg,cc-by-nc,Alan Siegel
@@ -5828,7 +5833,7 @@ Sabulina douglasii,52435360,33391272,jpeg,cc-by,Matt Berger
 Sabulina douglasii,128729338,78644259,jpg,cc-by-nc,steve-beatty
 Sabulina douglasii,128729351,78644259,jpg,cc-by-nc,steve-beatty
 Sabulina douglasii,123672857,75582603,jpeg,cc-by-nc,Christina Lew McLain
-Sabulina douglasii,198481551,117520445,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Sabulina douglasii,198481551,117520445,jpg,cc0
 Sagina apetala,50953768,32488276,jpeg,cc-by-nc,James Bailey
 Sagina apetala,202378153,119698472,jpeg,cc-by-nc,jburger
 Sagina apetala,268382363,155274448,jpg,cc-by-nc,Cat Chang
@@ -5837,11 +5842,11 @@ Sagina apetala,38899757,25132777,jpeg,cc-by,Ken-ichi Ueda
 Sagina decumbens subsp. occidentalis,68313587,43023504,jpg,cc-by,crothfels
 Sagina decumbens subsp. occidentalis,68313604,43023504,jpg,cc-by,crothfels
 Sagina decumbens subsp. occidentalis,68313621,43023504,jpg,cc-by,crothfels
-Sagina procumbens,328575103,187831661,jpg,cc-by-nc,emilyychang
 Sagina procumbens,69473821,43804291,jpg,cc-by,crothfels
 Sagina procumbens,99898360,62357792,jpeg,cc-by-nc,Andrea Wuenschel
 Sagina procumbens,99898363,62357792,jpeg,cc-by-nc,Andrea Wuenschel
 Sagina procumbens,18564330,12802668,jpg,cc-by-nc,Damon Tighe
+Sagina procumbens,571974696,316572365,jpg,cc-by-nc,Saumitra Kelkar
 Sagittaria montevidensis subsp. calycina,440707327,246822941,jpeg,cc-by-nc,AP
 Sagittaria montevidensis subsp. calycina,440707364,246822941,jpeg,cc-by-nc,AP
 Sagittaria montevidensis subsp. calycina,461277253,246822941,jpg,cc-by-nc,AP
@@ -6119,7 +6124,7 @@ Sherardia arvensis,145281006,88076691,jpg,cc-by-nc,Damon Tighe
 Sherardia arvensis,145281020,88076691,jpg,cc-by-nc,Damon Tighe
 Sherardia arvensis,145281037,88076691,jpg,cc-by-nc,Damon Tighe
 Sherardia arvensis,145281062,88076691,jpg,cc-by-nc,Damon Tighe
-Sherardia arvensis,117738897,72236214,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Sherardia arvensis,117738897,72236214,jpg,cc0
 Sidalcea diploscypha,191837764,113556152,jpeg,cc-by-nc,jbrichards
 Sidalcea diploscypha,41512625,26723909,jpeg,cc-by,Ken-ichi Ueda
 Sidalcea diploscypha,41512644,26723909,jpeg,cc-by,Ken-ichi Ueda
@@ -6149,7 +6154,7 @@ Silene verecunda,896978,713954,JPG,cc-by-nc,kevinhintsa
 Silene verecunda,666254605,364939760,jpg,cc0
 Silene verecunda,666254604,364939760,jpg,cc0
 Silene verecunda,666254606,364939760,jpg,cc0
-Silene verecunda,675705351,369897987,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Silene verecunda,675705351,369897987,jpg,cc0
 Silybum marianum,171259117,102449521,jpg,cc-by-nc,Damon Tighe
 Silybum marianum,171259135,102449521,jpg,cc-by-nc,Damon Tighe
 Silybum marianum,18092861,12528715,jpg,cc-by-nc,Tony Iwane
@@ -6334,7 +6339,7 @@ Stachys rigida var. quercetorum,68639938,43245665,jpg,cc-by-nc,Cat Chang
 Stachys rigida var. quercetorum,68639916,43245665,jpg,cc-by-nc,Cat Chang
 Stachys rigida var. quercetorum,7766932,6189318,jpg,cc-by-nc,Cat Chang
 Stachys rigida var. quercetorum,7766903,6189318,jpg,cc-by-nc,Cat Chang
-Stachys rigida var. rigida,70010244,44159189,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Stachys rigida var. rigida,70010244,44159189,jpg,cc0
 Stachys rigida var. rigida,72074828,45452256,jpeg,cc-by-nc,Damon Tighe
 Stachys rigida var. rigida,72074839,45452256,jpeg,cc-by-nc,Damon Tighe
 Stachys rigida var. rigida,72074893,45452256,jpeg,cc-by-nc,Damon Tighe
@@ -6342,8 +6347,8 @@ Stachys rigida var. rigida,72075140,45452256,jpeg,cc-by-nc,Damon Tighe
 Stebbinsoseris heterocarpa,122868658,75127491,jpg,cc-by-nc,Cat Chang
 Stebbinsoseris heterocarpa,122868690,75127491,jpg,cc-by-nc,Cat Chang
 Stebbinsoseris heterocarpa,122868747,75127491,jpg,cc-by-nc,Cat Chang
-Stebbinsoseris heterocarpa,66897696,42143739,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Stebbinsoseris heterocarpa,66898671,42143739,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Stebbinsoseris heterocarpa,66897696,42143739,jpg,cc0
+Stebbinsoseris heterocarpa,66898671,42143739,jpg,cc0
 Stellaria media,1614748,1287398,jpg,cc-by-nc,Philip B. Stark
 Stellaria media,482819842,268597828,jpg,cc-by-nc,eleggua
 Stellaria media,37714985,24397010,jpeg,cc-by-nc,Damon Tighe
@@ -6362,6 +6367,7 @@ Stellaria pallida,472360745,262984879,jpeg,cc-by-nc,T. W. Carson
 Stenotaphrum secundatum,344654129,195847291,jpeg,cc-by-nc,Abby McBride
 Stenotaphrum secundatum,651238786,357080182,jpg,cc-by-nc,Saumitra Kelkar
 Stenotaphrum secundatum,651238782,357080182,jpg,cc-by-nc,Saumitra Kelkar
+Stenotaphrum secundatum,730038027,397993485,jpg,cc-by-nc,asa_jkb
 Stephanomeria elata,144157026,87436108,jpg,cc-by-nc,Helen Hancock
 Stephanomeria elata,144159078,87436108,jpg,cc-by-nc,Helen Hancock
 Stephanomeria elata,144159079,87436108,jpg,cc-by-nc,Helen Hancock
@@ -6441,7 +6447,7 @@ Symphoricarpos mollis,257088783,149215755,jpeg,cc0
 Symphoricarpos mollis,184854660,109656721,jpeg,cc-by-nc,compassrose
 Symphyotrichum chilense,108741674,67321372,jpg,cc-by-nc,Ulysses M
 Symphyotrichum chilense,108741654,67321372,jpg,cc-by-nc,Ulysses M
-Symphyotrichum chilense,322953702,184967145,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Symphyotrichum chilense,322953702,184967145,jpg,cc0
 Symphyotrichum chilense,320633853,183752972,jpg,cc-by-nc,jzuckut
 Symphyotrichum chilense,320633881,183752972,jpg,cc-by-nc,jzuckut
 Symphyotrichum lanceolatum var. hesperium,248156518,144571766,jpg,cc-by-nc,steve-beatty
@@ -6636,8 +6642,8 @@ Trifolium depauperatum var. truncatum,362116120,204843699,jpeg,cc-by-nc,uropappu
 Trifolium depauperatum var. truncatum,362116148,204843699,jpeg,cc-by-nc,uropappus
 Trifolium dichotomum,7173527,5776773,jpg,cc-by-nc,wanderingfalcon
 Trifolium dichotomum,378045886,213904954,jpeg,cc-by-nc,Cat Chang
-Trifolium dichotomum,119929093,73459003,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
-Trifolium dichotomum,119931440,73459003,jpg,cc-by-nc,Dan Fitzgerald (Fitz)
+Trifolium dichotomum,119929093,73459003,jpg,cc0
+Trifolium dichotomum,119931440,73459003,jpg,cc0
 Trifolium dichotomum,18169266,12573655,jpg,cc-by-nc,Christian Schwarz
 Trifolium dubium,274482808,158858512,jpg,cc-by-nc,Rick Joosten
 Trifolium dubium,373592803,211295575,jpeg,cc-by-nc,Ashley D
@@ -6834,7 +6840,7 @@ Typha angustifolia,431192884,241905677,jpeg,cc-by-nc,eliseaugust
 Typha angustifolia,44766269,28705974,jpg,cc-by-nc,LaurieF
 Typha angustifolia,44766162,28705974,jpg,cc-by-nc,LaurieF
 Typha angustifolia,198191972,117360553,jpeg,cc-by,Hydrocycler (Elizabeth Dougherty)
-Typha angustifolia,305669517,175819411,jpg,cc-by-nc,rachelahouser
+Typha angustifolia,305669517,175819411,jpg,cc-by-nc,Rachel Houser
 Typha domingensis,410079486,230790647,jpeg,cc-by-nc,Owen Bowie
 Typha domingensis,411275190,231340312,jpeg,cc-by-nc,Sandhana Siva
 Typha domingensis,412934100,232430562,jpeg,cc-by-nc,Jude Magann
@@ -6998,7 +7004,7 @@ Vinca major,34347784,22184108,jpg,cc-by,Kristiina Hurme
 Vinca major,57963315,36650592,jpg,cc-by-nc,joemama365
 Vinca major,259450,204451,jpg,cc-by,Ken-ichi Ueda
 Viola adunca subsp. adunca,123507341,75488159,jpg,cc-by-nc,Janna
-Viola adunca subsp. adunca,60552967,38127477,jpg,cc-by-nc,rachelahouser
+Viola adunca subsp. adunca,60552967,38127477,jpg,cc-by-nc,Rachel Houser
 Viola adunca subsp. adunca,508385319,282950281,jpg,cc-by-nc,tiramisu_lover
 Viola adunca subsp. adunca,557422319,308935471,jpg,cc-by-nc,James Bailey
 Viola adunca subsp. adunca,508385309,282950294,jpg,cc-by-nc,tiramisu_lover
