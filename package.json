@@ -1,9 +1,7 @@
 {
   "devDependencies": {
-    "eslint": "^10.11.0"
-  },
-  "dependencies": {
-    "@ca-plant-list/ca-plant-list": "^0.4.41"
+    "@ca-plant-list/ca-plant-list": "^0.4.53",
+    "eslint": "^10.17.0"
   },
   "type": "module"
 }
